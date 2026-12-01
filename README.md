@@ -7,15 +7,16 @@ A **Fallout 4 VR** mod list installed with Wabbajack. It comes with two Mod Orga
 - **AxelRuiz - ES**: everything translated into Spanish (mods, MCM and menus).
 - **AxelRuiz - EN**: the same list in English.
 
-Current version: **0.7.4** (beta). Bugs are possible: let us know on [Discord](https://discord.gg/EHJa5sK3zJ) and attach your crash log.
+Current version: **0.7.6** (beta). Bugs are possible: let us know on [Discord](https://discord.gg/EHJa5sK3zJ) and attach your crash log.
 
 ### What's included
 
 - **Stable base**: Unofficial Fallout 4 Patch, Unofficial Fallout 4 VR Fix and Classic Fallout Mod (CFM VR), plus our own merged patch and cell patch.
-- **VR physics and hands**: FRIK (full body), the ROCK family (ROCK, PAPER, ROCK Wall Climbing, RobCo PALM wheel menu, RPS UI), Virtual Holsters and VR HUD.
+- **VR physics and hands**: FRIK (full body), the ROCK family (ROCK, PAPER, ROCK Wall Climbing, RobCo PALM wheel menu, RPS UI), Virtual Holsters, VR HUD, Mods Config FO4 VR and Bullet Time VATS VR (F4SEVR Remake).
 - **Interface**: FallUI, Complex Item Sorter, Pip-Boy weapon folders, Pip-Boy Dual Colors VR and a satellite Pip-Boy world map with cell grid. XDI VR for dialogue.
-- **Content**: Sim Settlements 2, Start Me Up, Raider Overhaul, Legendary Item Fixes, Wasteland Ronin, Outcasts and Remnants, The Fens Sheriff's Department, DOOM VR weapons and many VR-ready weapons.
-- **Looks**: texture overhauls, NPC facelifts and hair, CBBE with physics, BodyTalk 4 and Body Morph VR (BodySlide morphs in VR), Vivid Waters, Reflective Water, Clean Water, True Rain VR and BlurAway VR (DLAA).
+- **Content**: Sim Settlements 2, Start Me Up, Raider Overhaul, Legendary Item Fixes, Wasteland Ronin, Outcasts and Remnants, The Fens Sheriff's Department, DOOM VR weapons and many VR-ready weapons. Equippable Dogmeat Skins Redux (Dogmeat keeps his vanilla look by default).
+- **Looks**: texture overhauls, NPC facelifts and hair, CBBE with physics, BodyTalk 4 and Body Morph VR (BodySlide morphs in VR), Vivid Waters, Reflective Water, Clean Water, True Rain VR, seasons and BlurAway VR (DLAA). More variety in world objects through Base Object Swapper.
+- **Choose your landscape**: desert (Desperados Overhaul, default) or forest (Boston Natural Surroundings + T.H.C. Tree Hugger Commonwealth). See below.
 - **Performance**: Faster Shadows, Faster Loose Files and other VR performance fixes.
 - **Spanish profile**: every mod with text translated, plus Spanish voice packs by Axel for Start Me Up, Sim Settlements 2 (Chapter 1), Settlers and Tales of the Commonwealth, Outcasts and Remnants, Point Lookout and more.
 
@@ -53,8 +54,19 @@ Copy these files from `Fallout 4\Data` to `Fallout 4 VR\Data`:
 - Wait until the messages in the top left disappear, then save and reload.
 - Copy the contents of the **Config for Documents** mod (under the "100 Instructions" separator) into `Documents\My Games\Fallout4VR`. It adds the list's `ROCK.toml` (in `Mods_Config\ROCK`, with `FrikUserWeaponOffsets = true`) and tuned grips for several modded weapons (`FRIK_Config\Weapons_Offsets`). Without it, those weapons are held wrong.
 - The first time you load into the game, ROCK opens its setup wizard: pick your controllers and the main settings.
+- **Left-handed players:** the list's `ROCK.toml` is set to the right hand, so copying it replaces what you chose in the wizard. Either copy only the `FRIK_Config` folder and change `FrikUserWeaponOffsets` to `true` in your own `ROCK.toml`, or after copying set `DefaultHand = "left"` under `[FiringHand]`. Do **not** use the game's own left-handed option: ROCK does not support it. Fine-tune the left-hand grip in `[FiringHand.Left]` (`GripOffsetGameUnits`).
+- Vanilla weapons are placed by ROCK, not FRIK, so the FRIK weapon editor only works on weapons that have a file in `FRIK_Config\Weapons_Offsets`.
 - **Sim Settlements 2** (recommended): before leaving the bathroom, use the holotape on top of the toilet and enable the cities. Stay inside until it says they have loaded (about 2 minutes).
 - In Settings → Mod Config adjust FRIK, Virtual Holsters, FallUI and the HUD.
+
+### Choose your landscape (blocks 93 and 94)
+
+Two green separators in MO2 hold two options. Only one may be enabled at a time.
+
+- **93 Landscape A - DESERT** (default): Desperados Overhaul.
+- **94 Landscape B - FOREST** (disabled): Boston Natural Surroundings (trees only) + T.H.C. Tree Hugger Commonwealth, with its distant LOD and a cell patch for this list.
+
+To switch, untick every mod under 93 and tick every mod under 94 (the [ES] ones only in the Spanish profile). Start a new game after switching.
 
 ### Optionals (block 99)
 
@@ -75,6 +87,8 @@ They come disabled. Enable them in MO2 by ticking their box.
 - **DLC NPCs have no voice in the EN profile:** your DLC are in another language. Copy them from an English Fallout 4.
 - **Voices do not match the profile:** the Steam game language must match the profile (Spanish for ES, English for EN).
 - **Wabbajack fails extracting a file:** check your antivirus (it may quarantine it) and try again.
+- **Freezes or crashes that nobody else gets:** the game folder must be clean. AxelRuiz never puts files there, everything runs from MO2. Look for `dxgi.dll`, `d3d11.dll`, ReShade or ENB files and loose files in `Data` left by other lists. The safest fix is to delete the whole Fallout 4 VR folder, reinstall it from Steam, launch it once, and copy the DLC again.
+- **Weapons held wrong:** see the left-handed and FRIK notes under "When starting a new game".
 
 ### Open permissions
 
