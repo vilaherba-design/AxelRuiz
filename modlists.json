@@ -21,24 +21,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/vilaherba-design/AxelRuiz/main/axelruiz-portada.webp",
       "readme": "https://github.com/vilaherba-design/AxelRuiz",
-      "download": "https://authored-files.wabbajack.org/AxelRuiz .wabbajack_e4bfe6fe-8de5-4a05-b99f-521238658372",
+      "download": "https://authored-files.wabbajack.org/AxelRuiz .wabbajack_1481fa6f-9745-40da-9d00-9e19f328ee1f",
       "machineURL": "AxelRuiz",
       "discordURL": "https://discord.gg/EHJa5sK3zJ",
       "websiteURL": "https://www.nexusmods.com/fallout4/mods/110989",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "Ib5QdvWtoIY=",
-      "Size": 2951482970,
+      "Hash": "rtUsQkmgm4I=",
+      "Size": 2951953368,
       "NumberOfArchives": 683,
-      "SizeOfArchives": 165094201925,
-      "NumberOfInstalledFiles": 111974,
-      "SizeOfInstalledFiles": 157651837025,
-      "TotalSize": 322746038950
+      "SizeOfArchives": 165094038245,
+      "NumberOfInstalledFiles": 111983,
+      "SizeOfInstalledFiles": 157650111145,
+      "TotalSize": 322744149390
     },
-    "version": "0.7.6",
+    "version": "0.7.7",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-11-26T10:30:59.0223784Z",
+    "dateUpdated": "2026-12-04T01:44:15.3938219Z",
     "repositoryName": ""
   }
 ]
