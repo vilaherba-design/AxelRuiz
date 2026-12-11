@@ -7,7 +7,7 @@ A **Fallout 4 VR** mod list installed with Wabbajack. It comes with two Mod Orga
 - **AxelRuiz - ES**: everything translated into Spanish (mods, MCM and menus).
 - **AxelRuiz - EN**: the same list in English.
 
-Current version: **0.7.6** (beta). Bugs are possible: let us know on [Discord](https://discord.gg/EHJa5sK3zJ) and attach your crash log.
+Current version: **0.7.7** (beta). Bugs are possible: let us know on [Discord](https://discord.gg/EHJa5sK3zJ) and attach your crash log.
 
 ### What's included
 
@@ -74,7 +74,6 @@ They come disabled. Enable them in MO2 by ticking their box.
 
 - **OpenComposite (VD)**: Virtual Desktop only. Leave it off if you use regular SteamVR.
 - **OCU FO4 (OpenComposite Unleashed)**: experimental alternative to OpenComposite (VD), not fully tested. Don't enable both.
-- **Quest Controller Fix**: fixes Meta Quest controllers under SteamVR.
 - **Vive Wand Controller Fix**: fixes Vive Wand controllers.
 - **Desktop Window VR**: shows the game in a desktop window.
 - **No Companion Window**: hides the desktop mirror window (SteamVR only, not with OpenComposite).
@@ -89,6 +88,10 @@ They come disabled. Enable them in MO2 by ticking their box.
 - **Wabbajack fails extracting a file:** check your antivirus (it may quarantine it) and try again.
 - **Freezes or crashes that nobody else gets:** the game folder must be clean. AxelRuiz never puts files there, everything runs from MO2. Look for `dxgi.dll`, `d3d11.dll`, ReShade or ENB files and loose files in `Data` left by other lists. The safest fix is to delete the whole Fallout 4 VR folder, reinstall it from Steam, launch it once, and copy the DLC again.
 - **Weapons held wrong:** see the left-handed and FRIK notes under "When starting a new game".
+
+### Support
+
+Report bugs, crashes and problems on [Discord](https://discord.gg/EHJa5sK3zJ) (attach your Buffout 4 crash log from `Documents\My Games\Fallout4VR\F4SE`) or in the Bugs tab of the [Nexus page](https://www.nexusmods.com/fallout4/mods/110989?tab=bugs). Support is free.
 
 ### Open permissions
 
