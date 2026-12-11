@@ -7,15 +7,15 @@ A **Fallout 4 VR** mod list installed with Wabbajack. It comes with two Mod Orga
 - **AxelRuiz - ES**: everything translated into Spanish (mods, MCM and menus).
 - **AxelRuiz - EN**: the same list in English.
 
-Current version: **0.7.7** (beta). Bugs are possible: let us know on [Discord](https://discord.gg/EHJa5sK3zJ) and attach your crash log.
+Current version: **0.7.8** (beta). Bugs are possible: let us know on [Discord](https://discord.gg/EHJa5sK3zJ) and attach your crash log.
 
 ### What's included
 
 - **Stable base**: Unofficial Fallout 4 Patch, Unofficial Fallout 4 VR Fix and Classic Fallout Mod (CFM VR), plus our own merged patch and cell patch.
-- **VR physics and hands**: FRIK (full body), the ROCK family (ROCK, PAPER, ROCK Wall Climbing, RobCo PALM wheel menu, RPS UI), Virtual Holsters, VR HUD, Mods Config FO4 VR and Bullet Time VATS VR (F4SEVR Remake).
+- **VR physics and hands**: FRIK (full body), the ROCK family (ROCK, PAPER, ROCK Wall Climbing, RobCo PALM wheel menu, RPS UI), SCISSORS (active ragdoll: push, grab and stab NPCs, physical melee, wounds and blood), Virtual Holsters, VR HUD, Mods Config FO4 VR and Bullet Time VATS VR (F4SEVR Remake).
 - **Interface**: FallUI, Complex Item Sorter, Pip-Boy weapon folders, Pip-Boy Dual Colors VR and a satellite Pip-Boy world map with cell grid. XDI VR for dialogue.
 - **Content**: Sim Settlements 2, Start Me Up, Raider Overhaul, Legendary Item Fixes, Wasteland Ronin, Outcasts and Remnants, The Fens Sheriff's Department, DOOM VR weapons and many VR-ready weapons. Equippable Dogmeat Skins Redux (Dogmeat keeps his vanilla look by default).
-- **Looks**: texture overhauls, NPC facelifts and hair, CBBE with physics, BodyTalk 4 and Body Morph VR (BodySlide morphs in VR), Vivid Waters, Reflective Water, Clean Water, True Rain VR, seasons and BlurAway VR (DLAA). More variety in world objects through Base Object Swapper.
+- **Looks**: texture overhauls, NPC facelifts and hair, CBBE (body physics from SCISSORS), BodyTalk 4 and Body Morph VR (BodySlide morphs in VR), Vivid Waters, Reflective Water, Clean Water, True Rain VR, seasons and BlurAway VR (DLAA). More variety in world objects through Base Object Swapper.
 - **Choose your landscape**: desert (Desperados Overhaul, default) or forest (Boston Natural Surroundings + T.H.C. Tree Hugger Commonwealth). See below.
 - **Performance**: Faster Shadows, Faster Loose Files and other VR performance fixes.
 - **Spanish profile**: every mod with text translated, plus Spanish voice packs by Axel for Start Me Up, Sim Settlements 2 (Chapter 1), Settlers and Tales of the Commonwealth, Outcasts and Remnants, Point Lookout and more.
